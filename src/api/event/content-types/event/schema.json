@@ -1,0 +1,44 @@
+{
+  "kind": "collectionType",
+  "collectionName": "events",
+  "info": {
+    "singularName": "event",
+    "pluralName": "events",
+    "displayName": "Мероприятие",
+    "description": "Events and activities"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "minLength": 2,
+      "maxLength": 255,
+      "default": "",
+      "private": false
+    },
+    "description": {
+      "type": "richtext",
+      "required": false,
+      "maxLength": 5000,
+      "private": false
+    },
+    "photo": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    },
+    "datetime": {
+      "type": "string",
+      "required": true,
+      "minLength": 1,
+      "maxLength": 255,
+      "default": "",
+      "private": false
+    }
+  }
+}
